@@ -36,17 +36,22 @@
   $("checkoutForm").addEventListener("submit",async e=>{
     e.preventDefault();const btn=$("submitOrder"),msg=$("checkoutMessage");btn.disabled=true;btn.textContent="جارٍ إرسال الطلب...";
     try{
-      const entries=Object.entries(cart).map(([id,q])=>({p:productById(id),q})).filter(x=>x.p&&x.q>0);
+      const entries=Object.entries(cart).map(([id,q])=>({p:productById(id),q})).filter(x=>x.p&&Number.isInteger(x.q)&&x.q>0);
       if(!entries.length)throw new Error("السلة فارغة.");
-      const f=new FormData(e.currentTarget),items=entries.map(x=>({product_id:x.p.id,product_name:x.p.name,unit_price:Number(x.p.price),quantity:x.q}));
-      const total=entries.reduce((s,x)=>s+Number(x.p.price)*x.q,0);
-      const {data:order,error:orderError}=await db.from("orders").insert({customer_name:f.get("customer_name").trim(),phone:f.get("phone").trim(),address:f.get("address").trim(),notes:f.get("notes").trim(),total}).select("id,order_number").single();
-      if(orderError)throw orderError;
-      const {error:itemError}=await db.from("order_items").insert(items.map(x=>({...x,order_id:order.id})));
-      if(itemError){console.error("Order created but items insert failed",itemError);throw new Error("تم تسجيل الطلب لكن تعذر حفظ تفاصيله. تواصلي مع المتجر مع رقم الطلب "+order.order_number)}
-      cart={};persist();e.currentTarget.reset();msg.className="form-message success";msg.textContent="تم استلام طلبك بنجاح. رقم الطلب: "+order.order_number+" — شكرًا لاختيارك RÉE.";
-      btn.textContent="تم إرسال الطلب";
-      setTimeout(()=>$("checkoutDialog").close(),4500);
+      if(entries.some(x=>x.q>20))throw new Error("الحد الأقصى 20 قطعة من كل منتج.");
+      const f=new FormData(e.currentTarget);
+      const {data,error}=await db.rpc("create_order",{
+        p_customer_name:f.get("customer_name").trim(),
+        p_phone:f.get("phone").trim(),
+        p_address:f.get("address").trim(),
+        p_notes:f.get("notes").trim()||null,
+        p_items:entries.map(x=>({product_id:x.p.id,quantity:x.q}))
+      });
+      if(error)throw error;
+      const order=Array.isArray(data)?data[0]:data;
+      if(!order?.order_number)throw new Error("لم يصل تأكيد الطلب. تواصلي مع المتجر قبل إعادة المحاولة.");
+      cart={};persist();e.currentTarget.reset();msg.className="form-message success";msg.textContent="تم استلام طلبك بنجاح. رقم الطلب: "+order.order_number+" — الإجمالي: "+money(order.total)+" — شكرًا لاختيارك RÉE.";
+      btn.textContent="تم إرسال الطلب";setTimeout(()=>$("checkoutDialog").close(),5000);
     }catch(err){console.error(err);msg.className="form-message";msg.textContent=err.message||"تعذر إرسال الطلب. حاولي مرة أخرى."}
     finally{btn.disabled=false;if(btn.textContent!=="تم إرسال الطلب")btn.textContent="تأكيد الطلب"}
   });
