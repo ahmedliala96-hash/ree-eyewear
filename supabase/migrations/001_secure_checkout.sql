@@ -24,7 +24,7 @@ security definer
 set search_path = ''
 as $function$
 declare
-  v_order_id uuid := gen_random_uuid();
+  v_order_id uuid := pg_catalog.gen_random_uuid();
   v_order_number bigint;
   v_total numeric(12,2) := 0;
   v_item jsonb;
@@ -100,7 +100,7 @@ begin
     insert into public.order_items
       (id, order_id, product_id, product_name, unit_price, quantity)
     values
-      (gen_random_uuid(),
+      (pg_catalog.gen_random_uuid(),
        v_order_id,
        (v_item ->> 'product_id')::uuid,
        v_item ->> 'product_name',
