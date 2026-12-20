@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171717"><meta name="description" content="RÉE Eyewear — اختاري نظارتك المفضلة">
+<title>RÉE Eyewear | نظارتك لها حكاية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#">RÉE<span> EYEWEAR</span></a><nav><a href="#shop">المتجر</a><a href="#about">عن RÉE</a></nav><button class="cart-trigger" id="openCart">السلة <b id="cartCount">0</b></button></header>
+<main>
+<section class="hero"><div class="hero-copy"><p class="eyebrow">ELEGANCE IN EVERY SHADE</p><h1>نظارتك.<br><em>حكايتك.</em></h1><p>اختاري الإطلالة اللي تشبهك، بتفاصيل بسيطة وأناقة مختلفة.</p><a class="button light" href="#shop">اكتشفي المجموعة</a></div><div class="hero-art"><div class="hero-orbit"></div><div class="hero-mark">RÉE</div><span>THE NEW<br>COLLECTION</span></div></section>
+<section class="shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2>تسوّقي المجموعة</h2></div><p>كل قطعة ليها طابعها الخاص.</p></div><div id="productGrid" class="product-grid"><div class="loading">بنحمّل المجموعة...</div></div></section>
+<section class="about" id="about"><p class="eyebrow">ABOUT RÉE</p><h2>Elegance in every shade.</h2><p>اختيارات أنيقة تكمل تفاصيل يومك.</p></section>
+</main>
+<footer><a class="brand" href="#">RÉE<span> EYEWEAR</span></a><p>© <span id="year"></span> RÉE Eyewear</p><a href="admin.html">إدارة المتجر</a></footer>
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات"><div class="drawer-head"><h2>سلة مشترياتك</h2><button class="icon-btn" id="closeCart" aria-label="إغلاق">×</button></div><div id="cartItems" class="cart-items"><p class="muted">السلة فارغة حاليًا.</p></div><div class="cart-bottom"><div class="total-line"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div><button class="button dark full" id="checkoutBtn">إتمام الطلب</button></div></aside>
+<dialog id="checkoutDialog"><form id="checkoutForm" class="checkout-form"><button type="button" class="dialog-close" id="closeCheckout">×</button><p class="eyebrow">ONE LAST STEP</p><h2>بيانات التوصيل</h2><label>الاسم بالكامل<input name="customer_name" required maxlength="100" autocomplete="name"></label><label>رقم الموبايل<input name="phone" required inputmode="tel" maxlength="30" autocomplete="tel"></label><label>العنوان بالتفصيل<textarea name="address" required rows="3" maxlength="500"></textarea></label><label>ملاحظات (اختياري)<textarea name="notes" rows="2" maxlength="500"></textarea></label><div class="total-line"><span>الإجمالي</span><strong id="checkoutTotal">0 ج.م</strong></div><button class="button dark full" type="submit" id="submitOrder">تأكيد الطلب</button><p class="form-message" id="checkoutMessage" role="status"></p></form></dialog>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
+</body></html>
