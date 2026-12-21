@@ -55,5 +55,7 @@
     }catch(err){console.error(err);msg.className="form-message";msg.textContent=err.message||"تعذر إرسال الطلب. حاولي مرة أخرى."}
     finally{btn.disabled=false;if(btn.textContent!=="تم إرسال الطلب")btn.textContent="تأكيد الطلب"}
   });
+  const menuToggle=$("menuToggle"),mainNav=$("mainNav");
+  if(menuToggle&&mainNav){menuToggle.addEventListener("click",()=>mainNav.classList.toggle("open"));mainNav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>mainNav.classList.remove("open")));}
   $("year").textContent=new Date().getFullYear();loadProducts();
 })();
