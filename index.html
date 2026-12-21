@@ -1,23 +1,26 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#171717"><meta name="description" content="RÉE Eyewear — اختاري نظارتك المفضلة">
-<title>RÉE Eyewear | نظارتك لها حكاية</title>
+<html lang="ar" dir="rtl"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#171b23">
+<meta name="description" content="RÉE Eyewear — اختاري نظارتك المفضلة بإطلالة أنيقة."><title>RÉE Eyewear — أناقتك في كل نظرة</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-<header class="topbar"><a class="brand" href="#">RÉE<span> EYEWEAR</span></a><nav><a href="#shop">المتجر</a><a href="#about">عن RÉE</a></nav><button class="cart-trigger" id="openCart">السلة <b id="cartCount">0</b></button></header>
-<main>
-<section class="hero"><div class="hero-copy"><p class="eyebrow">ELEGANCE IN EVERY SHADE</p><h1>نظارتك.<br><em>حكايتك.</em></h1><p>اختاري الإطلالة اللي تشبهك، بتفاصيل بسيطة وأناقة مختلفة.</p><a class="button light" href="#shop">اكتشفي المجموعة</a></div><div class="hero-art"><div class="hero-orbit"></div><div class="hero-mark">RÉE</div><span>THE NEW<br>COLLECTION</span></div></section>
-<section class="shop-section" id="shop"><div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2>تسوّقي المجموعة</h2></div><p>كل قطعة ليها طابعها الخاص.</p></div><div id="productGrid" class="product-grid"><div class="loading">بنحمّل المجموعة...</div></div></section>
-<section class="about" id="about"><p class="eyebrow">ABOUT RÉE</p><h2>Elegance in every shade.</h2><p>اختيارات أنيقة تكمل تفاصيل يومك.</p></section>
-</main>
-<footer><a class="brand" href="#">RÉE<span> EYEWEAR</span></a><p>© <span id="year"></span> RÉE Eyewear</p><a href="admin.html">إدارة المتجر</a></footer>
-<div class="overlay" id="overlay"></div>
-<aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات"><div class="drawer-head"><h2>سلة مشترياتك</h2><button class="icon-btn" id="closeCart" aria-label="إغلاق">×</button></div><div id="cartItems" class="cart-items"><p class="muted">السلة فارغة حاليًا.</p></div><div class="cart-bottom"><div class="total-line"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div><button class="button dark full" id="checkoutBtn">إتمام الطلب</button></div></aside>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css"><link rel="stylesheet" href="store-v2.css"></head><body>
+<div class="promo-bar"><span>✦ &nbsp; مجموعة RÉE الجديدة</span><i></i><span>أناقة بتفاصيل مختلفة</span><i></i><span>اختاري الإطار اللي يشبهك</span></div>
+<header class="site-header"><a class="brand" href="#home"><span class="brand-symbol">R</span><span class="brand-name">RÉE<small>E Y E W E A R</small></span></a><button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+<nav class="main-nav" id="mainNav"><a class="active" href="#home">الرئيسية</a><a href="#shop">المتجر</a><a href="#categories">المجموعات</a><a href="#story">عن RÉE</a><a href="#contact">تواصلي معنا</a></nav>
+<div class="header-actions"><a href="#shop" aria-label="تسوقي">⌕</a><a href="admin.html" aria-label="إدارة المتجر">♙</a><button class="cart-trigger" id="openCart" aria-label="سلة المشتريات">♧<b id="cartCount">0</b></button></div></header>
+<main id="home"><section class="hero"><div class="hero-shade"></div><div class="hero-content"><p class="eyebrow light">THE ART OF SEEING</p><h1>إطلالة<br>تعكس <em>شخصيتك</em></h1><p>نظارات بتصميم أنيق وتفاصيل تكمل أسلوبك في كل يوم.</p><a class="gold-btn" href="#shop">اكتشفي المجموعة <span>←</span></a></div><div class="hero-note">RÉE / COLLECTION</div></section>
+<section class="section categories-section" id="categories"><div class="section-title"><span></span><h2>اكتشفي مجموعاتنا</h2><span></span></div><div class="category-grid">
+<a class="category-card" href="#shop"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=600&q=85" alt="نظارات شمسية"><b>نظارات شمسية</b></a>
+<a class="category-card" href="#shop"><img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=600&q=85" alt="إطارات طبية"><b>إطارات طبية</b></a>
+<a class="category-card" href="#shop"><img src="https://images.unsplash.com/photo-1577803645773-f96470509666?auto=format&fit=crop&w=600&q=85" alt="إطلالات يومية"><b>إطلالات يومية</b></a>
+<a class="category-card" href="#shop"><img src="https://images.unsplash.com/photo-1508296695146-257a814070b4?auto=format&fit=crop&w=600&q=85" alt="ستايل رجالي"><b>ستايل رجالي</b></a>
+<a class="category-card" href="#shop"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=85" alt="ستايل نسائي"><b>ستايل نسائي</b></a></div></section>
+<section class="section featured-section" id="shop"><div class="section-title"><span></span><h2>تسوّقي المجموعة</h2><span></span></div><div class="product-grid" id="productGrid"><div class="loading">بنحمّل المجموعة...</div></div></section>
+<section class="story-section" id="story"><div class="story-photo story-brand-panel"><span>RÉE</span><small>SEE YOUR STYLE</small></div><div class="story-copy"><p class="eyebrow">THE RÉE STORY</p><h2>أكثر من مجرد نظارة</h2><p>في RÉE بنؤمن إن النظارة مش بس وسيلة للرؤية؛ هي جزء من أسلوبك وتعبير عن شخصيتك. اختاري التصميم اللي يكمّل تفاصيلك ويخلي إطلالتك أقرب ليكي.</p><div class="values"><div><span>◇</span><b>تصميم<br>مدروس</b></div><div><span>▱</span><b>تفاصيل<br>مميزة</b></div><div><span>♧</span><b>أناقة<br>كل يوم</b></div></div><a class="gold-btn" href="#shop">تصفحي المجموعة <span>←</span></a></div></section>
+<section class="horizon-banner"><div><p class="eyebrow light">RÉE EYEWEAR</p><h2>اختاري إطلالتك القادمة</h2><p>تفاصيل بسيطة تصنع فرقًا كبيرًا.</p><a class="gold-btn" href="#shop">تسوّقي الآن <span>←</span></a></div></section>
+<section class="newsletter" id="contact"><div class="newsletter-copy"><span class="mail-icon">✉</span><div><h3>خليكي قريبة من RÉE</h3><p>تابعي أحدث المجموعات والتصميمات الجديدة.</p></div></div><div class="socials"><a class="instagram-link" href="https://www.instagram.com/ree_eyewear/" target="_blank" rel="noopener noreferrer">◎ Instagram @ree_eyewear</a></div></section></main>
+<footer class="site-footer"><div class="footer-main"><div class="footer-brand"><a class="brand" href="#home"><span class="brand-symbol">R</span><span class="brand-name">RÉE<small>E Y E W E A R</small></span></a><p>أناقتك في كل نظرة.</p><div class="socials"><a class="instagram-link" href="https://www.instagram.com/ree_eyewear/" target="_blank" rel="noopener noreferrer">◎ Instagram</a></div></div><div class="footer-col"><h4>المتجر</h4><a href="#shop">كل المنتجات</a><a href="#categories">المجموعات</a></div><div class="footer-col"><h4>عن RÉE</h4><a href="#story">قصتنا</a><a href="#contact">تواصلي معنا</a></div><div class="footer-col"><h4>خدمة العملاء</h4><a href="https://www.instagram.com/ree_eyewear/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="admin.html">إدارة المتجر</a></div></div><div class="footer-bottom"><span>© <span id="year"></span> RÉE Eyewear. جميع الحقوق محفوظة.</span><span>RÉE EYEWEAR</span></div></footer>
+<div class="overlay" id="overlay"></div><aside class="drawer" id="cartDrawer" aria-label="سلة المشتريات"><div class="drawer-head"><h2>سلة مشترياتك</h2><button class="icon-btn" id="closeCart" aria-label="إغلاق">×</button></div><div id="cartItems" class="cart-items"><p class="muted">السلة فارغة حاليًا.</p></div><div class="cart-bottom"><div class="total-line"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div><button class="button dark full" id="checkoutBtn">إتمام الطلب</button></div></aside>
 <dialog id="checkoutDialog"><form id="checkoutForm" class="checkout-form"><button type="button" class="dialog-close" id="closeCheckout">×</button><p class="eyebrow">ONE LAST STEP</p><h2>بيانات التوصيل</h2><label>الاسم بالكامل<input name="customer_name" required maxlength="100" autocomplete="name"></label><label>رقم الموبايل<input name="phone" required inputmode="tel" maxlength="30" autocomplete="tel"></label><label>العنوان بالتفصيل<textarea name="address" required rows="3" maxlength="500"></textarea></label><label>ملاحظات (اختياري)<textarea name="notes" rows="2" maxlength="500"></textarea></label><div class="total-line"><span>الإجمالي</span><strong id="checkoutTotal">0 ج.م</strong></div><button class="button dark full" type="submit" id="submitOrder">تأكيد الطلب</button><p class="form-message" id="checkoutMessage" role="status"></p></form></dialog>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script>
-</body></html>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script><script src="config.js"></script><script src="app.js"></script></body></html>
