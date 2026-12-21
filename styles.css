@@ -5,3 +5,8 @@
 /* RÉE: tighter hijab eyewear crop; Egyptian pound pricing */
 .category-card[data-filter="women"] img,.story-image img{object-fit:cover;object-position:center 28%;}
 .price,.cart-row p,.total-line strong{font-variant-numeric:tabular-nums}
+
+/* Approved RÉE layout refinements */
+.reviews,.review-grid,.review-card{display:none!important}
+.hero-photo{object-position:center 32%}
+.category-card[data-filter="women"] img,.story-image img{object-position:center 24%}
