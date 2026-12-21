@@ -10,3 +10,7 @@
 .reviews,.review-grid,.review-card{display:none!important}
 .hero-photo{object-position:center 32%}
 .category-card[data-filter="women"] img,.story-image img{object-position:center 24%}
+
+/* Reliable image fallback: never show a broken-image glyph */
+img.image-unavailable{display:block;object-fit:contain;background:linear-gradient(135deg,#eee5da,#d8c8b5);color:#8b6849;min-height:90px;font-family:'Playfair Display',serif}
+.instagram-icon{width:23px;height:23px;display:inline-block;vertical-align:middle;color:#c9a27b}
