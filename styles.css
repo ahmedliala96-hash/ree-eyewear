@@ -14,3 +14,7 @@
 /* Reliable image fallback: never show a broken-image glyph */
 img.image-unavailable{display:block;object-fit:contain;background:linear-gradient(135deg,#eee5da,#d8c8b5);color:#8b6849;min-height:90px;font-family:'Playfair Display',serif}
 .instagram-icon{width:23px;height:23px;display:inline-block;vertical-align:middle;color:#c9a27b}
+
+/* Locally hosted approved brand imagery */
+.hero-photo{object-position:center 28%}.story-image img{object-position:center 50%}.collection-banner>img{width:min(46%,520px);height:90%;top:5%;right:5%;object-fit:contain;border:0;border-radius:8px;transform:none;box-shadow:none;background:#f7f2eb}
+.category-card img{object-fit:cover}
