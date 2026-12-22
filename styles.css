@@ -68,3 +68,17 @@ footer{grid-template-columns:1.5fr repeat(3,1fr);padding-top:34px}
  .story-image,.story-image img{height:230px;min-height:230px}
  .collection-banner>img{right:-12%;width:58%;opacity:.65}
 }
+
+/* Final image and layout polish */
+.category-card img{background:#eee3d7;object-fit:cover}
+.category-card:nth-child(4) img{object-position:18% center}
+.category-card:nth-child(5) img{object-position:82% center}
+.category-card:nth-child(1) img,.category-card:nth-child(2) img,.category-card:nth-child(3) img,.category-card:nth-child(6) img{object-fit:cover;object-position:center 46%}
+.hero-photo{object-position:60% center}
+.story-image img{object-position:24% center}
+.collection-banner>img{object-fit:contain;background:transparent;padding:10px}
+@media(max-width:650px){
+ .hero-photo{object-position:64% center}
+ .story-image img{object-position:24% 40%}
+ .category-card img{height:92px}
+}
