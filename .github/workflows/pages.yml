@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Extract new RÉE image assets
+        run: unzip -o assets/REE_Eyewear_1080_Assets.zip -d assets
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
